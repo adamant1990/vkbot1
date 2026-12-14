@@ -126,8 +126,11 @@ async def search_trip_handler(message: Message):
             return
     
     await message.answer(
-        "🔍 Введите маршрут в формате: ГородОтправления-ГородНазначения\n"
-        "Например: Туймазы-Уфа или Туймазы Уфа"
+        "🔍 Введите маршрут поездки\n\n"
+        "Укажите город отправления и город назначения.\n\n"
+        "Например:\n"
+        "📍 Туймазы — Уфа\n\n"
+        "Можно вводить через дефис или пробел."
     )
     await ctx.set(f"search_state_{user_id}", SearchState.WAITING_ROUTE)
 
